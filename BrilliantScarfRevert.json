@@ -1,0 +1,11 @@
+{
+  "id": "BrilliantScarfRevert",
+  "name": "Brilliant Scarf Revert (艳丽围巾回调)",
+  "author": "Xia",
+  "version": "1.2.0",
+  "description": "Reverts the v0.113.0 nerf to Nonupeipe's Ancient relic Brilliant Scarf: the 5th card you play from your hand each turn is free again (was the 6th). Also restores the relic description in all languages. Standalone (no framework dependency); three independent guard layers keep the revert active even if another mod overwrites the value or a game update renames a member.",
+  "has_dll": true,
+  "has_pck": true,
+  "affects_gameplay": true,
+  "min_game_version": "0.113.0"
+}
