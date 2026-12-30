@@ -1,5 +1,7 @@
 # Brilliant Scarf Revert（艳丽围巾回调）
 
+[简体中文](README.md) | [English](README.en.md)
+
 《杀戮尖塔 2》独立 Mod：把先古遗物 **艳丽围巾（Brilliant Scarf）** 回调到 v0.113.0 削弱之前的数值，并用三层独立兜底保证效果不会悄悄失效。
 
 | | 官方 v0.113.0+（削弱后） | 本 Mod |
@@ -12,7 +14,7 @@
 
 ## 直接使用
 
-可直接下载 GitHub Releases 里的 `BrilliantScarfRevert-1.2.0.zip`，或自行构建后在 `dist/BrilliantScarfRevert/` 获取：
+可直接订阅 [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3866333352)，或下载 GitHub Releases 里的 `BrilliantScarfRevert-1.2.0.zip`，也可自行构建后在 `dist/BrilliantScarfRevert/` 获取：
 
 ```
 BrilliantScarfRevert/
